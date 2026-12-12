@@ -1,0 +1,23 @@
+# ==========================================================
+#  Laboratório PHP — arquivos que NÃO devem ir ao repositório
+# ==========================================================
+
+# Dados de runtime / produção (pastas dos alunos, cotas FTP, logs)
+uploads/
+user_*/
+.ftpquota
+error_log*
+*.log
+
+# Scripts de teste/debug locais (contêm credenciais e chamadas reais)
+test_*.php
+aa.php
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ⚠️ ATENÇÃO: o config.php versionado aqui contém apenas placeholders.
+# Se você editar o config.php do SERVIDOR com credenciais reais,
+# NÃO faça commit dessas alterações — elas ficariam no histórico para sempre.
